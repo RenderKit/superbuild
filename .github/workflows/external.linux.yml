@@ -26,7 +26,7 @@ jobs:
         echo "Installing build dependencies..."
         dnf update -y
         dnf group install "Development Tools" -y
-        dnf install -y git cmake mesa-libGL-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel python3.11-devel
+        dnf install -y git cmake mesa-libGL-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel python3.12-devel
 
     - name: Checkout Repository
       uses: actions/checkout@v4
